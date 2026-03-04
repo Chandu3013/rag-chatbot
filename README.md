@@ -41,3 +41,4 @@ Then open the Streamlit URL in your browser.
 - First run downloads the embedding model from Hugging Face.
 - Vector DB is local and persistent in `./chroma_db`.
 - Click **Reset Vector DB** in the sidebar to clear indexed data.
+-sony is a new branch
